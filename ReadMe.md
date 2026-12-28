@@ -1,3 +1,5 @@
+[UNO R4 WiFi commissioning instructions](docs/uno-r4.md) — BNO086 sensor and readiness checks only. Actuator outputs remain off.
+
 # BBControl
 
 A drive system for BB units.
